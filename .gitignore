@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# env files (never commit real keys)
+.env
+.env.local
+.env.*.local
+
+# source documents & local presentations (keep phone-bearing resumes off GitHub!)
+*.pdf
+*.pptx
+*.md
+!README.md
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
