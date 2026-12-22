@@ -12,8 +12,9 @@
 .env.local
 .env.*.local
 
-# source documents & local presentations (keep phone-bearing resumes off GitHub!)
+# source documents & local presentations (keep raw PDFs off GitHub except public/resume.pdf)
 *.pdf
+!public/resume.pdf
 *.pptx
 *.md
 !README.md

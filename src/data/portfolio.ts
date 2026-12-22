@@ -106,8 +106,7 @@ export const PROFILE = {
   email: "kattaabhijeet2006@gmail.com",
   github: "https://github.com/kattaabhijeet",
   linkedin: "https://www.linkedin.com/in/abhijeet-katta/",
-  // Replace with "/resume.pdf" once a phone-free resume PDF is placed in /public/resume.pdf
-  resumeUrl: null as string | null,
+  resumeUrl: "/resume.pdf" as string | null,
 };
 
 export interface ExperienceItem {
