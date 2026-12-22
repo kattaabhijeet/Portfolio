@@ -48,6 +48,13 @@ export function ContactSection() {
       return;
     }
 
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(form.email.trim())) {
+      setStatus("error");
+      setFeedback("Please enter a valid email address (e.g., name@company.com).");
+      return;
+    }
+
     // If Web3Forms key isn't configured yet, gracefully open a prefilled email draft
     if (!WEB3FORMS_KEY || WEB3FORMS_KEY === "your_web3forms_access_key_here") {
       const subject = encodeURIComponent(
